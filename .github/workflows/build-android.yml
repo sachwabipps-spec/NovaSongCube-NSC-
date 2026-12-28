@@ -25,8 +25,11 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Setup Android SDK
+            - name: Setup Android SDK
         uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK licenses
+        run: yes | sdkmanager --licenses
 
       - name: Install dependencies
         run: npm install
