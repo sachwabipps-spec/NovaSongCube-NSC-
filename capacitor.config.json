@@ -1,0 +1,6 @@
+{
+  "appId": "com.novasongcube.game",
+  "appName": "NovaSongCube",
+  "webDir": "web",
+  "bundledWebRuntime": false
+}

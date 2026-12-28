@@ -1,0 +1,43 @@
+{
+  "name": "novasongcube",
+  "version": "1.0.0",
+  "description": "NovaSongCube - jeu de rythme",
+  "author": "NovaSongCube",
+  "private": true,
+  "scripts": {
+    "build:windows": "electron-builder --win nsis",
+    "cap:sync": "cap sync android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "build": {
+    "appId": "com.novasongcube.game",
+    "productName": "NovaSongCube",
+    "directories": {
+      "output": "dist/windows"
+    },
+    "files": [
+      "electron/**/*",
+      "web/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "artifactName": "NovaSongCube-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "main": "electron/main.js"
+}
