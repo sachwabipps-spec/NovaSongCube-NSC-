@@ -5,7 +5,7 @@
   "author": "NovaSongCube",
   "private": true,
   "scripts": {
-    "build:windows": "electron-builder --win nsis",
+    "build:windows": "electron-builder --win nsis --publish never",
     "cap:sync": "cap sync android"
   },
   "devDependencies": {
